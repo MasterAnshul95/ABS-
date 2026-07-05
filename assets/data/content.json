@@ -1,0 +1,300 @@
+{
+  "company": {
+    "name": "AB Mec",
+    "fullName": "AB Mec Industrial Spares & Hydraulics",
+    "tagline": "Precision Parts. Powerful Machines.",
+    "established": 2009,
+    "phone": "+91 98765 43210",
+    "phoneAlt": "+91 91234 56780",
+    "email": "sales@abmec.in",
+    "supportEmail": "support@abmec.in",
+    "whatsapp": "+91 98765 43210",
+    "searchPlaceholder": "Search parts, machines, brands…",
+    "address": {
+      "line1": "Plot 24, Industrial Estate, Phase II",
+      "line2": "GIDC, Ahmedabad",
+      "city": "Gujarat",
+      "pincode": "382445",
+      "country": "India"
+    },
+    "hours": "Mon - Sat: 9:00 AM - 7:00 PM",
+    "gst": "24ABMEC0000A1Z5",
+    "cin": "U28900GJ2009PTC056789",
+    "socials": {
+      "facebook": "https://facebook.com",
+      "instagram": "https://instagram.com",
+      "linkedin": "https://linkedin.com",
+      "youtube": "https://youtube.com"
+    }
+  },
+  "nav": [
+    { "label": "Home", "href": "index.html" },
+    { "label": "About", "href": "pages/about.html" },
+    { "label": "Products", "href": "pages/products.html", "children": [
+      { "label": "Concrete Pump Parts", "href": "pages/products.html#concrete-pump" },
+      { "label": "JCB & Earth-Mover Spares", "href": "pages/products.html#jcb-parts" },
+      { "label": "Hydraulic Machines", "href": "pages/products.html#hydraulics" },
+      { "label": "Seal Kits & Fittings", "href": "pages/products.html#seal-kits" }
+    ]},
+    { "label": "Services", "href": "pages/services.html", "children": [
+      { "label": "Part Identification", "href": "pages/services.html" },
+      { "label": "Hydraulic Repair & Overhaul", "href": "pages/services.html" },
+      { "label": "Custom Power Packs", "href": "pages/services.html" },
+      { "label": "Breakdown Support", "href": "pages/services.html" }
+    ]},
+    { "label": "Contact", "href": "pages/contact.html" }
+  ],
+  "hero": {
+    "badge": "Trusted since 2009",
+    "titleLines": ["Precision crafted", "industrial parts", "& hydraulic power"],
+    "subtitle": "Premium concrete pump spares, JCB & earth-mover parts and complete hydraulic machinery — engineered for outstanding performance, reliability and value across India.",
+    "ctaPrimary": { "label": "Explore Products", "href": "pages/products.html" },
+    "ctaSecondary": { "label": "Become a Dealer", "href": "pages/contact.html" },
+    "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&q=80",
+    "marquee": ["Concrete Pumps", "JCB Spares", "Hydraulic Cylinders", "Wear Plates", "Seal Kits", "Pipelines", "Couplings", "Pistons", "Power Packs"]
+  },
+  "stats": [
+    { "value": 15, "suffix": "+", "label": "Years in Business" },
+    { "value": 5000, "suffix": "+", "label": "Parts in Stock" },
+    { "value": 1200, "suffix": "+", "label": "Happy Clients" },
+    { "value": 30, "suffix": "+", "label": "Cities Served" }
+  ],
+  "process": {
+    "eyebrow": "How we work",
+    "title": "Our Process",
+    "steps": [
+      { "icon": "search", "title": "Survey & Identify", "text": "Share your machine model or a photo — our engineers pinpoint the exact part." },
+      { "icon": "tag", "title": "Quote & Confirm", "text": "Get a clear, itemised quote with honest pricing and availability." },
+      { "icon": "truck", "title": "Dispatch & Deliver", "text": "Picked, packed and dispatched from ready stock — often the same day." },
+      { "icon": "tools", "title": "Fit & Support", "text": "Fitment guidance and after-sales support to keep your machine running." }
+    ]
+  },
+  "productTabs": {
+    "eyebrow": "What we supply",
+    "title": "Products",
+    "tabs": [
+      { "id": "concrete", "name": "Concrete Pump", "items": [
+        { "name": "Wear & Cutting Plates", "image": "https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=700&q=80" },
+        { "name": "Concrete Pistons", "image": "https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=700&q=80" },
+        { "name": "Delivery Pipelines", "image": "https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=700&q=80" },
+        { "name": "S-Valve Assemblies", "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=80" },
+        { "name": "Spectacle Plates", "image": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=700&q=80" },
+        { "name": "Hopper Grates", "image": "https://images.unsplash.com/photo-1531758854681-1c5c5a5c4e2e?auto=format&fit=crop&w=700&q=80" }
+      ]},
+      { "id": "jcb", "name": "JCB & Earthmovers", "items": [
+        { "name": "Bucket Teeth & Adapters", "image": "https://images.unsplash.com/photo-1579412690850-bd41cd0af56f?auto=format&fit=crop&w=700&q=80" },
+        { "name": "Pins & Bushes", "image": "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=700&q=80" },
+        { "name": "Oil & Air Filters", "image": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=700&q=80" },
+        { "name": "Undercarriage Parts", "image": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=700&q=80" },
+        { "name": "Brake & Clutch Plates", "image": "https://images.unsplash.com/photo-1597844808175-1e2ca4b8c0d8?auto=format&fit=crop&w=700&q=80" },
+        { "name": "Engine Spares", "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=700&q=80" }
+      ]},
+      { "id": "hydraulics", "name": "Hydraulics", "items": [
+        { "name": "Hydraulic Cylinders", "image": "https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=700&q=80" },
+        { "name": "Gear & Piston Pumps", "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=80" },
+        { "name": "Hydraulic Motors", "image": "https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=700&q=80" },
+        { "name": "Control Valves", "image": "https://images.unsplash.com/photo-1635424709842-c5a5a07c4b8f?auto=format&fit=crop&w=700&q=80" },
+        { "name": "Custom Power Packs", "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=700&q=80" },
+        { "name": "Hoses & Fittings", "image": "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=700&q=80" }
+      ]},
+      { "id": "seals", "name": "Seals & Fittings", "items": [
+        { "name": "Cylinder Seal Kits", "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=80" },
+        { "name": "O-Rings & Oil Seals", "image": "https://images.unsplash.com/photo-1635424709842-c5a5a07c4b8f?auto=format&fit=crop&w=700&q=80" },
+        { "name": "Pipe Clamps & Couplings", "image": "https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=700&q=80" },
+        { "name": "Quick-Release Couplers", "image": "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=700&q=80" },
+        { "name": "Dust Wipers", "image": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=700&q=80" },
+        { "name": "Rubber Gaskets", "image": "https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=700&q=80" }
+      ]}
+    ]
+  },
+  "about": {
+    "eyebrow": "Who We Are",
+    "title": "Powering construction with reliable parts",
+    "lead": "For over fifteen years, AB Mec has been the partner contractors trust for genuine, durable and competitively priced industrial spares and hydraulic systems.",
+    "paragraphs": [
+      "AB Mec began as a small spares counter serving local concrete pump operators and has grown into a full-line supplier of construction-equipment parts and hydraulic machinery. We stock OEM-grade and high-quality aftermarket components for the brands you depend on.",
+      "Our team of mechanical engineers and field technicians understands the real conditions your machines work in. We don't just sell parts — we recommend the right part, ensure correct fitment, and keep your equipment running with minimal downtime.",
+      "From a single seal kit to a complete hydraulic overhaul, every order ships with the same commitment to quality, honest pricing and fast turnaround."
+    ],
+    "image": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Heavy machinery on a construction site",
+    "values": [
+      { "icon": "shield", "title": "Genuine Quality", "text": "OEM-grade and certified aftermarket parts that meet original specifications." },
+      { "icon": "truck", "title": "Fast Dispatch", "text": "Large ready stock and same-day dispatch on most common spares." },
+      { "icon": "tools", "title": "Expert Support", "text": "Engineers who help you identify the exact part for your machine." },
+      { "icon": "tag", "title": "Fair Pricing", "text": "Direct sourcing and bulk buying passed on as transparent prices." }
+    ]
+  },
+  "why": {
+    "eyebrow": "The AB Mec difference",
+    "title": "Why AB Mec",
+    "lead": "Every part we supply is backed by genuine sourcing, expert fitment and real after-sales support — built to perform across the toughest site conditions.",
+    "readMore": { "label": "More about us", "href": "pages/about.html" },
+    "tiles": [
+      { "title": "Genuine Parts", "text": "OEM-grade & certified aftermarket", "image": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=900&q=80", "big": true },
+      { "title": "Hydraulics", "text": "Cylinders, pumps & power packs", "image": "https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=700&q=80" },
+      { "title": "Sealing", "text": "Precision seal kits & O-rings", "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=80" },
+      { "title": "Ready Stock", "text": "5000+ parts on the shelf", "image": "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=700&q=80" },
+      { "title": "Custom Builds", "text": "Power packs to your spec", "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=700&q=80" }
+    ]
+  },
+  "productCategories": [
+    {
+      "id": "concrete-pump",
+      "name": "Concrete Pump Parts",
+      "short": "Wear plates, cutting rings, pistons, pipelines & spectacle plates.",
+      "description": "Complete range of concrete pump spares for trailer pumps, boom pumps and line pumps. Built to handle abrasive concrete and high-pressure pumping cycles.",
+      "image": "https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=900&q=80",
+      "items": ["Wear & Cutting Plates", "Concrete Pistons", "Delivery Pipelines", "Spectacle Wear Plates", "S-Valve Assemblies", "Hopper Grates"]
+    },
+    {
+      "id": "jcb-parts",
+      "name": "JCB & Earth-Mover Spares",
+      "short": "Bucket teeth, pins, bushes, filters & undercarriage parts.",
+      "description": "Genuine and aftermarket spares for JCB backhoe loaders, excavators and other earth-moving equipment. Keep your fleet productive on every site.",
+      "image": "https://images.unsplash.com/photo-1579412690850-bd41cd0af56f?auto=format&fit=crop&w=900&q=80",
+      "items": ["Bucket Teeth & Adapters", "Pins & Bushes", "Oil & Air Filters", "Undercarriage Parts", "Brake & Clutch Plates", "Engine Spares"]
+    },
+    {
+      "id": "hydraulics",
+      "name": "Hydraulic Machines & Cylinders",
+      "short": "Cylinders, pumps, motors, valves & power packs.",
+      "description": "Full hydraulic solutions — from individual cylinders and gear pumps to complete custom-built power packs designed for your application.",
+      "image": "https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=900&q=80",
+      "items": ["Hydraulic Cylinders", "Gear & Piston Pumps", "Hydraulic Motors", "Control Valves", "Custom Power Packs", "Hoses & Fittings"]
+    },
+    {
+      "id": "seal-kits",
+      "name": "Seal Kits & Sealing",
+      "short": "O-rings, oil seals, wipers & complete cylinder seal kits.",
+      "description": "Precision sealing components to stop leaks and restore pressure. We match seals to your exact cylinder bore and rod dimensions.",
+      "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=80",
+      "items": ["Cylinder Seal Kits", "Oil Seals", "O-Rings", "Dust Wipers", "Piston Seals", "Rod Seals"]
+    },
+    {
+      "id": "fittings",
+      "name": "Couplings & Fittings",
+      "short": "Clamps, gaskets, couplings, hoses & pipe fittings.",
+      "description": "All the connecting hardware that keeps concrete and hydraulic lines tight, safe and leak-free under high pressure.",
+      "image": "https://images.unsplash.com/photo-1635424709842-c5a5a07c4b8f?auto=format&fit=crop&w=900&q=80",
+      "items": ["Pipe Clamps & Couplings", "Rubber Gaskets", "Hydraulic Hoses", "Quick-Release Couplers", "Reducers & Elbows", "Snap Bands"]
+    },
+    {
+      "id": "tools",
+      "name": "Workshop Tools & Consumables",
+      "short": "Grease, oils, hand tools & maintenance consumables.",
+      "description": "Everything your workshop needs for routine service and repairs — lubricants, filters, tools and consumables from trusted brands.",
+      "image": "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=900&q=80",
+      "items": ["Hydraulic Oils", "Greases & Lubricants", "Hand & Power Tools", "Cleaning Consumables", "Thread Sealants", "Safety Gear"]
+    }
+  ],
+  "services": [
+    { "icon": "search", "title": "Part Identification", "text": "Send us a photo or your machine model and our engineers identify the exact part you need — no guesswork." },
+    { "icon": "wrench", "title": "Hydraulic Repair & Overhaul", "text": "Cylinder reconditioning, pump repair and full hydraulic system overhauls in our equipped workshop." },
+    { "icon": "cog", "title": "Custom Power Packs", "text": "Design and build of bespoke hydraulic power packs tailored to your pressure, flow and space requirements." },
+    { "icon": "truck", "title": "Pan-India Delivery", "text": "Fast, tracked dispatch to over 30 cities with reliable logistics partners." },
+    { "icon": "clock", "title": "Breakdown Support", "text": "Priority sourcing and dispatch when your machine is down and every hour counts." },
+    { "icon": "chart", "title": "Bulk & AMC Supply", "text": "Annual maintenance contracts and bulk supply agreements for fleets and large contractors." }
+  ],
+  "projects": {
+    "eyebrow": "Recent work",
+    "title": "Projects & Case Studies",
+    "items": [
+      { "title": "Schwing Pump Overhaul", "location": "RMC Plant, Ahmedabad", "image": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80" },
+      { "title": "Fleet AMC — 40 Machines", "location": "JCB Fleet, Surat", "image": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=900&q=80" },
+      { "title": "Custom Hydraulic Power Pack", "location": "Steel Plant, Pune", "image": "https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=900&q=80" },
+      { "title": "Boom Pump Rebuild", "location": "Metro Project, Mumbai", "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=80" },
+      { "title": "Wear-Plate Supply Contract", "location": "Infra Project, Vadodara", "image": "https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=900&q=80" }
+    ]
+  },
+  "industries": [
+    { "name": "Construction", "icon": "building" },
+    { "name": "Real Estate", "icon": "home" },
+    { "name": "Infrastructure", "icon": "road" },
+    { "name": "Mining", "icon": "mountain" },
+    { "name": "Ready-Mix Concrete", "icon": "truck" },
+    { "name": "Equipment Rental", "icon": "key" }
+  ],
+  "testimonials": [
+    { "name": "Rajesh Patel", "role": "Site Engineer, Skyline Builders", "quote": "AB Mec found us a discontinued S-valve in two days when everyone else said it was unavailable. Saved us a week of downtime.", "rating": 5 },
+    { "name": "Imran Shaikh", "role": "Fleet Manager, Concrete Movers", "quote": "Their wear plates last noticeably longer than what we used before, and the pricing is honest. Now our default supplier.", "rating": 5 },
+    { "name": "Suresh Kumar", "role": "Owner, SK Earthworks", "quote": "I just send a photo on WhatsApp and the right JCB part arrives. The team genuinely knows machines.", "rating": 5 },
+    { "name": "Anita Desai", "role": "Procurement Head, BuildWell Infra", "quote": "Reliable bulk supply and proper invoicing with GST. Easy to work with for our AMC requirements.", "rating": 5 }
+  ],
+  "blogs": {
+    "eyebrow": "Insights",
+    "title": "Latest from AB Mec",
+    "items": [
+      { "title": "How to extend concrete pump wear-plate life", "excerpt": "Simple maintenance habits and the right material grade can dramatically increase the service life of your wear and cutting plates.", "image": "https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=700&q=80", "date": "May 2026", "href": "#" },
+      { "title": "Choosing the right hydraulic cylinder seal kit", "excerpt": "Bore size, rod diameter and operating pressure all matter. Here's how to match a seal kit that actually stops the leak.", "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=80", "date": "Apr 2026", "href": "#" },
+      { "title": "JCB undercarriage maintenance checklist", "excerpt": "Track tension, pins, bushes and idlers — the five checks that prevent expensive undercarriage failures on site.", "image": "https://images.unsplash.com/photo-1579412690850-bd41cd0af56f?auto=format&fit=crop&w=700&q=80", "date": "Apr 2026", "href": "#" },
+      { "title": "Signs your hydraulic pump needs servicing", "excerpt": "Noise, heat, slow response and contamination — spot the early warnings before a full breakdown costs you days.", "image": "https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=700&q=80", "date": "Mar 2026", "href": "#" },
+      { "title": "OEM vs aftermarket: what actually matters", "excerpt": "A practical look at when genuine parts are worth it and when a quality aftermarket part does the job for less.", "image": "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=700&q=80", "date": "Mar 2026", "href": "#" }
+    ]
+  },
+  "brands": ["Schwing", "Putzmeister", "JCB", "SANY", "Bosch Rexroth", "Yuken", "Parker", "Komatsu"],
+  "certifications": {
+    "eyebrow": "Standards & Trust",
+    "title": "Built to spec, certified to standard",
+    "lead": "Every part and process is backed by recognised quality standards and genuine sourcing — so you get reliability you can document.",
+    "items": [
+      { "icon": "shield", "code": "ISO 9001:2015", "label": "Quality Management" },
+      { "icon": "check", "code": "OEM-GRADE", "label": "Authorised Sourcing" },
+      { "icon": "cog", "code": "GMP-READY", "label": "Workshop Process" },
+      { "icon": "chart", "code": "QC-TESTED", "label": "Every Batch Inspected" },
+      { "icon": "tag", "code": "GST-BILLED", "label": "Transparent Invoicing" },
+      { "icon": "clock", "code": "24/7", "label": "Breakdown Support" }
+    ]
+  },
+  "faqs": [
+    { "q": "Do you supply genuine OEM parts?", "a": "Yes. We stock OEM-grade parts where available and high-quality certified aftermarket alternatives, and we always tell you clearly which one you're getting." },
+    { "q": "Can you help if I don't know the exact part number?", "a": "Absolutely. Send us your machine model or a clear photo of the part and our engineers will identify the correct component for you." },
+    { "q": "Do you deliver outside Gujarat?", "a": "Yes, we dispatch across India to over 30 cities through reliable logistics partners with tracking." },
+    { "q": "Do you offer credit or bulk pricing?", "a": "We offer bulk pricing and annual maintenance contracts for fleets and large contractors. Contact our sales team to discuss terms." },
+    { "q": "Can you repair hydraulic cylinders and pumps?", "a": "Yes, our equipped workshop handles cylinder reconditioning, pump repair and complete hydraulic overhauls." }
+  ],
+  "cta": {
+    "title": "Need a part fast? Let's get your machine running.",
+    "subtitle": "Talk to our team today for a quick quote on any concrete pump, JCB or hydraulic spare.",
+    "button": { "label": "Get a Free Quote", "href": "pages/contact.html" }
+  },
+  "contact": {
+    "eyebrow": "Get in Touch",
+    "title": "Let's find the right part for you",
+    "lead": "Reach out for quotes, part identification, repairs or bulk supply. We respond fast.",
+    "formFields": [
+      { "name": "name", "label": "Full Name", "type": "text", "placeholder": "Your name" },
+      { "name": "phone", "label": "Phone", "type": "tel", "placeholder": "+91" },
+      { "name": "email", "label": "Email", "type": "email", "placeholder": "you@company.com" },
+      { "name": "machine", "label": "Machine / Brand", "type": "text", "placeholder": "e.g. JCB 3DX, Schwing pump" },
+      { "name": "message", "label": "What do you need?", "type": "textarea", "placeholder": "Describe the part or service you're looking for" }
+    ]
+  },
+  "footer": {
+    "about": "AB Mec is your trusted source for concrete pump spares, JCB & earth-mover parts, and complete hydraulic machinery solutions across India.",
+    "columns": [
+      { "title": "Products", "links": [
+        { "label": "Concrete Pump Parts", "href": "pages/products.html#concrete-pump" },
+        { "label": "JCB Spares", "href": "pages/products.html#jcb-parts" },
+        { "label": "Hydraulic Machines", "href": "pages/products.html#hydraulics" },
+        { "label": "Seal Kits & Fittings", "href": "pages/products.html#seal-kits" }
+      ]},
+      { "title": "Company", "links": [
+        { "label": "About Us", "href": "pages/about.html" },
+        { "label": "Services", "href": "pages/services.html" },
+        { "label": "Contact", "href": "pages/contact.html" },
+        { "label": "Become a Dealer", "href": "pages/contact.html" }
+      ]},
+      { "title": "Resources", "links": [
+        { "label": "Insights & Blog", "href": "index.html#insights" },
+        { "label": "Projects", "href": "index.html#projects" },
+        { "label": "FAQs", "href": "pages/services.html" },
+        { "label": "Brochure", "href": "pages/contact.html" }
+      ]}
+    ],
+    "legalLinks": [
+      { "label": "Privacy Policy", "href": "#" },
+      { "label": "Disclaimer", "href": "#" }
+    ]
+  }
+}

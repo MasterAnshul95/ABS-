@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AB MEC // Industrial Parts & Hydraulic Power</title>
+  <meta name="description" content="AB Mec supplies premium concrete pump spares, JCB & earth-mover parts and complete hydraulic machinery solutions across India." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Archivo', 'Sora', 'sans-serif'], mono: ['JetBrains Mono', 'monospace'] }
+    } } };
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+</head>
+
+<body data-page="home" data-title="Home">
+  <div id="page-loader"><div><div id="loader-count">0<span>%</span></div><div class="loader-bar"><span></span></div></div></div>
+
+  <div id="site-header-mount"></div>
+
+  <main>
+    <!-- ============ 01 · HERO (3D scene) ============ -->
+    <section class="section relative overflow-hidden !pt-8 perspective">
+      <!-- depth background layers -->
+      <div class="absolute inset-0 -z-10 opacity-[.10]" data-depth="0.15">
+        <img data-parallax data-bind-src="hero.image" alt="" class="w-full h-[130%] object-cover" />
+      </div>
+      <div class="absolute inset-0 -z-10 pointer-events-none">
+        <div class="absolute top-[12%] right-[14%] w-72 h-72 rounded-full bg-[#f47216]/20 blur-[110px]" data-depth="0.3"></div>
+        <div class="absolute bottom-[6%] left-[6%] w-72 h-72 rounded-full bg-[#56b6ff]/10 blur-[120px]" data-depth="0.5"></div>
+      </div>
+      <!-- floating 3D parts -->
+      <div class="hidden md:block absolute inset-0 -z-10 pointer-events-none">
+        <div class="absolute top-[18%] right-[8%]" data-depth="0.9"><div class="ring3d w-28 h-28 spin-slow"></div></div>
+        <div class="absolute top-[58%] right-[22%]" data-depth="1.3"><div class="chip3d w-16 h-7 float-y rotate-12"></div></div>
+        <div class="absolute top-[40%] right-[4%]" data-depth="1.7"><div class="hex3d w-20 h-20 float-y-slow"></div></div>
+        <div class="absolute top-[72%] left-[10%]" data-depth="0.7"><div class="chip3d w-12 h-5 float-y-slow -rotate-6"></div></div>
+      </div>
+
+      <div class="container-x container-wide relative">
+        <div class="font-mono text-xs text-[var(--muted)] flex items-center justify-between border-b border-[var(--line)] pb-4 mb-10">
+          <span>[ 01 / 07 ] — INDEX</span>
+          <span class="hidden sm:block">CONCRETE · JCB · HYDRAULICS</span>
+          <span class="text-[var(--accent)]" data-bind="hero.badge"></span>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-10 items-end">
+          <div class="lg:col-span-7" data-depth="0.15">
+            <h1 class="font-display font-black text-[var(--ink)] leading-[0.92] text-[clamp(2.6rem,9vw,7rem)] uppercase">
+              <span class="block overflow-hidden"><span class="block" data-hero-line data-bind="hero.titleLines.0"></span></span>
+              <span class="block overflow-hidden"><span class="block text-gradient" data-hero-line data-bind="hero.titleLines.1"></span></span>
+              <span class="block overflow-hidden"><span class="block text-transparent [-webkit-text-stroke:1.5px_var(--line-strong)]" data-hero-line data-bind="hero.titleLines.2"></span></span>
+            </h1>
+            <p class="mt-7 max-w-xl text-base sm:text-lg text-[var(--text)] leading-relaxed" data-hero-fade data-bind="hero.subtitle"></p>
+            <div class="mt-8 flex flex-wrap gap-3" data-hero-fade>
+              <a class="btn btn-primary" data-bind-href="hero.ctaPrimary.href" data-bind="hero.ctaPrimary.label"></a>
+              <a class="btn btn-ghost" data-bind-href="hero.ctaSecondary.href" data-bind="hero.ctaSecondary.label"></a>
+            </div>
+            <!-- spec readout -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-px bg-[var(--line)] border border-[var(--line)] font-mono text-xs mt-10 max-w-xl" data-hero-fade>
+              <div class="bg-[var(--bg)] p-4"><div class="text-[var(--muted)]">EST.</div><div class="text-[var(--ink)] text-2xl font-display font-extrabold mt-1">2009</div></div>
+              <div class="bg-[var(--bg)] p-4"><div class="text-[var(--muted)]">SKU</div><div class="text-[var(--ink)] text-2xl font-display font-extrabold mt-1">5000+</div></div>
+              <div class="bg-[var(--bg)] p-4"><div class="text-[var(--muted)]">CITIES</div><div class="text-[var(--ink)] text-2xl font-display font-extrabold mt-1">30+</div></div>
+              <div class="bg-[var(--bg)] p-4"><div class="text-[var(--muted)]">RESP.</div><div class="text-[var(--accent)] text-2xl font-display font-extrabold mt-1">&lt;24H</div></div>
+            </div>
+          </div>
+
+          <!-- 3D tilt showcase stack -->
+          <div class="lg:col-span-5 relative" data-hero-fade data-depth="0.4">
+            <div class="absolute -top-6 -left-6 w-full h-full border border-[var(--line)] rounded-[6px] hidden lg:block" data-depth="0.2"></div>
+            <div data-tilt="12" class="card overflow-hidden relative">
+              <div class="relative h-[380px] pop-sm">
+                <img src="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=900&q=80" alt="Hydraulic unit" class="w-full h-full object-cover opacity-90" draggable="false" />
+                <span class="absolute top-3 left-3 font-mono text-[10px] px-2 py-1 bg-[var(--bg)]/80 text-[var(--accent)] border border-[var(--line)]">UNIT-001</span>
+                <span class="absolute bottom-3 right-3 font-mono text-[10px] px-2 py-1 bg-[var(--accent)] text-[#0a0e15]">IN STOCK</span>
+              </div>
+              <div class="p-4 font-mono text-[11px] text-[var(--muted)] flex items-center justify-between">
+                <span>STOCK: <span class="text-[#25d07a]">READY</span></span>
+                <span>DISPATCH: SAME-DAY</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-12 font-mono text-[11px] text-[var(--muted)] flex items-center gap-3 animate-pulse">
+          <span class="inline-block w-8 h-px bg-[var(--accent)]"></span>SCROLL TO EXPLORE DECK
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee-wrap overflow-hidden py-5 band">
+      <div id="m-marquee"></div>
+    </div>
+
+    <!-- ============ 02 · PROCESS ============ -->
+    <section class="section">
+      <div class="container-x">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-14">
+          <div class="reveal">
+            <span class="tag">02 — <span data-bind="process.eyebrow"></span></span>
+            <h2 class="font-display text-3xl md:text-5xl heading mt-4" data-bind="process.title"></h2>
+          </div>
+          <span class="font-mono text-xs text-[var(--muted)] reveal">04 STEPS · ENQUIRY → RUNNING</span>
+        </div>
+        <div id="m-process" class="grid md:grid-cols-4 gap-10 md:gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ============ 03 · CATALOGUE (filmstrip) ============ -->
+    <section class="section band">
+      <div class="container-x mb-10">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+          <div class="reveal">
+            <span class="tag">03 — CATALOGUE</span>
+            <h2 class="font-display text-3xl md:text-5xl heading mt-4" data-bind="productTabs.title"></h2>
+          </div>
+          <span class="font-mono text-xs text-[var(--muted)] reveal hidden md:flex items-center gap-2">DRAG <span class="inline-block w-10 h-px bg-[var(--accent)]"></span> TO BROWSE</span>
+        </div>
+      </div>
+      <div id="m-filmstrip" class="reveal"></div>
+      <div class="container-x text-center mt-12 reveal">
+        <a href="pages/products.html" class="btn btn-ghost">Full catalogue <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <!-- ============ 04 · ABOUT ============ -->
+    <section class="section">
+      <div class="container-x grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <div class="scene-3d reveal-left">
+          <div class="tilt-3d card overflow-hidden">
+            <img data-bind-src="about.image" alt="" class="w-full h-[440px] object-cover opacity-90" />
+          </div>
+        </div>
+        <div class="reveal-right">
+          <span class="tag">04 — <span data-bind="about.eyebrow"></span></span>
+          <h2 class="font-display text-3xl md:text-4xl heading mt-4" data-bind="about.title"></h2>
+          <p class="mt-5 text-lg text-[var(--text)] leading-relaxed" data-bind="about.lead"></p>
+          <p class="mt-4 text-[var(--muted)] leading-relaxed" data-bind="about.paragraphs.0"></p>
+          <a href="pages/about.html" class="btn btn-primary mt-7">Company file <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 · WHY (bento) ============ -->
+    <section class="section band bp-grid">
+      <div class="container-x grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-4">
+          <span class="tag">05 — <span data-bind="why.eyebrow"></span></span>
+          <h2 class="font-display text-3xl md:text-4xl heading mt-4" data-bind="why.title"></h2>
+          <p class="mt-5 text-[var(--text)] leading-relaxed" data-bind="why.lead"></p>
+          <a class="btn btn-primary mt-7" data-bind-href="why.readMore.href" data-bind="why.readMore.label"></a>
+        </div>
+        <div class="lg:col-span-8">
+          <div id="m-why-tiles" class="grid grid-cols-2 lg:grid-cols-3 gap-3 auto-rows-[150px]"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="section">
+      <div class="container-x grid grid-cols-2 lg:grid-cols-4 gap-px bg-[var(--line)] border border-[var(--line)]" id="m-stats" data-rot3d></div>
+    </section>
+
+    <!-- ============ STANDARDS / CERTIFICATIONS ============ -->
+    <section class="section band">
+      <div class="container-x">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-4">
+            <span class="tag"><span data-bind="certifications.eyebrow"></span></span>
+            <h2 class="font-display text-3xl md:text-4xl heading mt-4" data-bind="certifications.title"></h2>
+            <p class="mt-5 text-[var(--text)] leading-relaxed" data-bind="certifications.lead"></p>
+          </div>
+          <div class="lg:col-span-8">
+            <div id="m-certs" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 · PROJECTS ============ -->
+    <section id="projects" class="section band scroll-mt-24">
+      <div class="container-x">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-12">
+          <div class="reveal">
+            <span class="tag">06 — <span data-bind="projects.eyebrow"></span></span>
+            <h2 class="font-display text-3xl md:text-5xl heading mt-4" data-bind="projects.title"></h2>
+          </div>
+        </div>
+        <div id="m-projects" class="reveal"></div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section">
+      <div class="container-x">
+        <div class="mb-12 reveal">
+          <span class="tag">07 — CAPABILITIES</span>
+          <h2 class="font-display text-3xl md:text-5xl heading mt-4">More than a parts shop</h2>
+        </div>
+        <div id="m-services" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ============ INDUSTRIES ============ -->
+    <section class="section band">
+      <div class="container-x">
+        <div class="mb-10 reveal">
+          <span class="tag">SECTORS</span>
+          <h2 class="font-display text-3xl md:text-4xl heading mt-4">Industries we power</h2>
+        </div>
+        <div id="m-industries" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3"></div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section">
+      <div class="container-x">
+        <div class="mb-12 reveal">
+          <span class="tag">FIELD REPORTS</span>
+          <h2 class="font-display text-3xl md:text-5xl heading mt-4">Trusted on the ground</h2>
+        </div>
+        <div id="m-testimonials" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ============ INSIGHTS ============ -->
+    <section id="insights" class="section band scroll-mt-24">
+      <div class="container-x">
+        <div class="mb-12 reveal">
+          <span class="tag"><span data-bind="blogs.eyebrow"></span></span>
+          <h2 class="font-display text-3xl md:text-5xl heading mt-4" data-bind="blogs.title"></h2>
+        </div>
+        <div id="m-blogs" class="reveal"></div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="section">
+      <div class="container-x">
+        <div class="reveal relative overflow-hidden border border-[var(--line-strong)] bg-[var(--panel)] p-10 md:p-16 text-center">
+          <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-[#ff5e1a]/20 blur-[100px]"></div>
+          <span class="tag justify-center">TRANSMIT</span>
+          <h2 class="relative font-display text-3xl md:text-5xl heading mt-4 max-w-2xl mx-auto" data-bind="cta.title"></h2>
+          <p class="relative mt-4 text-[var(--muted)] max-w-xl mx-auto" data-bind="cta.subtitle"></p>
+          <a class="relative btn btn-primary mt-8" data-bind-href="cta.button.href" data-bind="cta.button.label"></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section band">
+      <div class="container-x max-w-3xl">
+        <div class="text-center mb-12 reveal">
+          <span class="tag justify-center">FAQ</span>
+          <h2 class="font-display text-3xl md:text-4xl heading mt-4">Frequently asked</h2>
+        </div>
+        <div id="m-faqs" class="space-y-3"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="components/icons.js"></script>
+  <script src="components/ui.js"></script>
+  <script src="components/widgets.js"></script>
+  <script src="components/shell.js"></script>
+  <script src="components/footer.js"></script>
+  <script src="assets/js/render.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/fx.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
